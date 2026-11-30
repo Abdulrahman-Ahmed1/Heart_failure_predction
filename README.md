@@ -1,12 +1,44 @@
 # ❤️ Heart Failure Prediction Using Machine Learning
 
+<p align="center">
+
+**An Intelligent Machine Learning System for Heart Disease Prediction**
+
+[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
+[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange.svg)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red.svg)](https://streamlit.io/)
+[![Status](https://img.shields.io/badge/Status-Completed-success.svg)]()
+
+</p>
+
+---
+
+## 🚀 Live Demo
+
+**Try the application online:**
+
+### [❤️ Open HeartCare AI – Live Demo](https://heartfailurepredction-nfsnbvh4gtape6hswm3kw9.streamlit.app/Heart_Disease_Prediction)
+
+The application is deployed using Streamlit Community Cloud.
+
+### Application Features
+
+- Interactive Home Dashboard.
+- Heart Disease Prediction.
+- Patient Clinical Information Input.
+- Data Analysis and Visualization.
+- Machine Learning Model Comparison.
+- Prediction Probability Display.
+
+---
+
 ## 1. Project Overview
 
-**Heart Failure Prediction** is a Machine Learning classification project designed to analyze patient clinical data and predict the presence or absence of heart disease.
+Heart Failure Prediction is a Machine Learning classification project designed to analyze patient clinical data and predict the presence or absence of heart disease.
 
-The project uses several classification algorithms to compare their performance and identify the most suitable model for prediction.
+The project uses multiple classification algorithms to compare their performance and identify the most suitable model for prediction.
 
-It also includes an interactive web application built with **Streamlit**, allowing users to enter patient information and receive a prediction from the trained SVM model.
+An interactive web application was developed using Streamlit, allowing users to enter clinical measurements and receive predictions from the trained Support Vector Machine (SVM) model.
 
 ### Project Objectives
 
@@ -15,14 +47,12 @@ It also includes an interactive web application built with **Streamlit**, allowi
 - Clean and preprocess the dataset.
 - Train multiple Machine Learning classification models.
 - Evaluate and compare model performance.
-- Select a suitable model for prediction.
-- Develop an interactive Streamlit application.
+- Select the best-performing model according to evaluation metrics.
+- Develop an interactive web application using Streamlit.
 
 ---
 
 ## 2. Technologies & Libraries
-
-The project was developed using Python and the following libraries:
 
 | Technology | Purpose |
 |---|---|
@@ -32,7 +62,7 @@ The project was developed using Python and the following libraries:
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
 | Scikit-learn | Machine Learning and preprocessing |
-| XGBoost | Gradient boosting classification |
+| XGBoost | Gradient Boosting classification |
 | Joblib | Saving and loading trained models |
 | Streamlit | Interactive web application |
 | Jupyter Notebook | Data analysis and model development |
@@ -41,19 +71,19 @@ The project was developed using Python and the following libraries:
 
 ## 3. Dataset Description
 
-The project uses the `heart.csv` dataset, containing clinical information about patients.
+The project uses the `heart.csv` dataset containing clinical information about patients.
 
 ### Dataset Information
 
 | Description | Value |
 |---|---:|
-| Total Records (Original) | 918 |
-| Total Features | 11 |
+| Total Records | 918 |
+| Input Features | 11 |
 | Target Variable | HeartDisease |
-| Missing Values (Original) | 0 |
-| Duplicate Records (Original) | 0 |
-| Training Percentage | 80% |
-| Testing Percentage | 20% |
+| Missing Values | 0 |
+| Duplicate Records | 0 |
+| Training Data | 80% |
+| Testing Data | 20% |
 | Random State | 42 |
 
 ### Dataset Features
@@ -83,7 +113,7 @@ The project uses the `heart.csv` dataset, containing clinical information about 
 
 ## 4. Exploratory Data Analysis (EDA)
 
-The notebook includes an exploratory analysis to understand the dataset and discover patterns in patient characteristics.
+Exploratory Data Analysis was performed to understand the dataset, identify patterns, and discover relationships between clinical features and the target variable.
 
 ### Analysis Performed
 
@@ -116,7 +146,7 @@ The notebook includes an exploratory analysis to understand the dataset and disc
 
 ## 5. Data Cleaning & Preprocessing
 
-The notebook performs several preprocessing operations before model training.
+Several preprocessing operations were applied before training the Machine Learning models.
 
 ### 5.1 Handling Invalid Values
 
@@ -128,11 +158,7 @@ The notebook performs several preprocessing operations before model training.
 
 ### 5.2 Encoding Categorical Features
 
-The notebook applies:
-
-**OneHotEncoder**
-
-Used for categorical features:
+OneHotEncoder was used for categorical features:
 
 - Sex
 - ChestPainType
@@ -144,7 +170,7 @@ The encoder uses `drop='first'`.
 
 ### 5.3 Feature Scaling
 
-The notebook applies **StandardScaler** to the following numerical features:
+StandardScaler was applied to the following numerical features:
 
 - Age
 - RestingBP
@@ -153,12 +179,12 @@ The notebook applies **StandardScaler** to the following numerical features:
 
 ### 5.4 Train-Test Split
 
-The dataset is divided into:
+The dataset was divided into:
 
 - Training Data: 80%
 - Testing Data: 20%
 
-The split uses `random_state=42` to make the experiment reproducible.
+The split uses `random_state=42` to support reproducibility.
 
 ---
 
@@ -170,51 +196,49 @@ Seven classification algorithms were trained and evaluated.
 
 A supervised classification algorithm that estimates the probability of a class using a logistic function.
 
-**Main purpose:** Establish a baseline classification model.
+**Purpose:** Establish a baseline classification model.
 
 ### 2. Support Vector Machine (SVM)
 
 A classification algorithm that finds an optimal decision boundary separating different classes.
 
-**Main purpose:** Classify patients based on their clinical features.
+**Purpose:** Classify patients based on their clinical features.
 
 ### 3. Random Forest
 
 An ensemble learning algorithm that combines multiple Decision Trees to improve classification performance.
 
-**Main purpose:** Improve prediction stability and classification accuracy.
+**Purpose:** Improve prediction stability and classification accuracy.
 
 ### 4. XGBoost
 
 An optimized gradient boosting algorithm that builds sequential decision trees to reduce prediction errors.
 
-**Main purpose:** Evaluate the performance of an advanced boosting model.
+**Purpose:** Evaluate the performance of an advanced boosting model.
 
 ### 5. Decision Tree
 
 A tree-based classification algorithm that makes predictions through a sequence of decision rules.
 
-**Main purpose:** Provide a simple and interpretable classification approach.
+**Purpose:** Provide a simple and interpretable classification approach.
 
 ### 6. Gradient Boosting
 
 An ensemble algorithm that builds models sequentially, with each new model attempting to correct previous errors.
 
-**Main purpose:** Improve predictive performance through boosting.
+**Purpose:** Improve predictive performance through boosting.
 
 ### 7. K-Nearest Neighbors (KNN)
 
 A distance-based classification algorithm that predicts a class according to the nearest training observations.
 
-**Main purpose:** Classify patients based on similarities between their clinical measurements.
+**Purpose:** Classify patients based on similarities between their clinical measurements.
 
 ---
 
 ## 7. Model Evaluation Metrics
 
 All models were evaluated using the same testing dataset.
-
-The notebook uses five main evaluation metrics:
 
 | Metric | Description |
 |---|---|
@@ -224,17 +248,21 @@ The notebook uses five main evaluation metrics:
 | F1-Score | Harmonic mean of Precision and Recall |
 | ROC-AUC | Measures the model's ability to distinguish between classes |
 
-The notebook also uses:
+### Additional Evaluation Tools
 
-**Confusion Matrix:** To examine correct and incorrect predictions for both classes.
+**Confusion Matrix**
 
-**Classification Report:** To provide detailed Precision, Recall, and F1-Score results.
+Used to examine correct and incorrect predictions for both classes.
+
+**Classification Report**
+
+Provides detailed Precision, Recall, and F1-Score results for each class.
 
 ---
 
 ## 8. Model Comparison
 
-The following table presents the actual evaluation results recorded in the project notebook.
+The following table presents the evaluation results recorded in the project notebook.
 
 | Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
 |---|---:|---:|---:|---:|---:|
@@ -246,73 +274,81 @@ The following table presents the actual evaluation results recorded in the proje
 | XGBoost | 83.15% | 89.32% | 82.14% | 85.58% | 92.00% |
 | Decision Tree | 73.37% | 81.19% | 73.21% | 77.00% | 73.41% |
 
-### Best Model Results
+### Best Model: SVM
 
-**SVM achieved the highest Accuracy and Recall among the evaluated models.**
+SVM was selected as the final prediction model used in the Streamlit application.
 
-- Accuracy: 87.50%
-- Precision: 90.09%
-- Recall: 89.29%
-- F1-Score: 89.69%
-- ROC-AUC: 92.72%
+**SVM Performance:**
 
-### Model Selection
+| Metric | Score |
+|---|---:|
+| Accuracy | 87.50% |
+| Precision | 90.09% |
+| Recall | 89.29% |
+| F1-Score | 89.69% |
+| ROC-AUC | 92.72% |
 
-SVM was selected as the prediction model used in the Streamlit application.
+### Model Selection Explanation
 
-The selection was based on its overall performance, particularly its highest Accuracy, Recall, and F1-Score.
+SVM achieved the highest Accuracy, Recall, and F1-Score among the evaluated models.
 
-However, Random Forest achieved the highest ROC-AUC (93.04%), while Logistic Regression achieved the highest Precision (91.43%).
+However:
 
-Therefore, SVM is the selected model for this implementation, not the winner of every evaluation metric.
+- Random Forest achieved the highest ROC-AUC at 93.04%.
+- Logistic Regression achieved the highest Precision at 91.43%.
+
+SVM was selected based on its overall performance and its strong balance between Accuracy, Recall, and F1-Score.
 
 ---
 
 ## 9. Streamlit Web Application
 
-The project includes an interactive web application built with Streamlit.
+The project includes an interactive web application built using Streamlit.
 
-### Application Features
+### Application Pages
 
-**1. Home Dashboard**
+#### 1. Home Dashboard
 
 - Project overview.
 - Dataset statistics.
 - Target distribution.
 - Main project features.
+- Machine Learning workflow.
 
-**2. Heart Disease Prediction**
+#### 2. Heart Disease Prediction
 
 - Enter patient clinical measurements.
 - Submit patient information.
 - Generate an SVM prediction.
 - Display the predicted class.
 - Display the model-estimated probability.
+- View submitted patient information.
 
-**3. Data Insights**
+#### 3. Data Insights
 
 - Dataset overview.
 - Data quality information.
 - Target distribution.
-- Exploratory data analysis.
+- Exploratory Data Analysis.
 - Feature comparisons.
 - Machine Learning model comparison.
+- Key findings.
 
-### Prediction Inputs
+### Prediction Input Features
 
 The application uses the following patient information:
 
-- Age
-- Sex
-- Chest Pain Type
-- Resting Blood Pressure
-- Cholesterol
-- Fasting Blood Sugar
-- Resting ECG
-- Maximum Heart Rate
-- Exercise-Induced Angina
-- Oldpeak
-- ST Slope
+1. Age
+2. Sex
+3. Chest Pain Type
+4. Resting Blood Pressure
+5. Cholesterol
+6. Fasting Blood Sugar
+7. Resting ECG
+8. Maximum Heart Rate
+9. Exercise-Induced Angina
+10. Oldpeak
+11. ST Slope
 
 ---
 
@@ -358,12 +394,10 @@ heart-failure-prediction/
 | `heart_failure_prediction.ipynb` | EDA, preprocessing, training, and evaluation |
 | `heart.csv` | Original dataset |
 | `heart_failure_pipeline.joblib` | Model artifact loaded by the Streamlit application |
-| `heart_failure_svm_notebook.joblib` | SVM model and preprocessing metadata saved by the notebook |
-| `data_loader.py` | Dataset loading function |
+| `heart_failure_svm_notebook.joblib` | SVM model artifact saved by the notebook |
+| `data_loader.py` | Dataset loading functions |
 | `predict.py` | Model loading and prediction functions |
 | `requirements.txt` | Project dependencies |
-
-**Note:** The Streamlit application loads `heart_failure_pipeline.joblib`. The notebook saves a separate artifact named `heart_failure_svm_notebook.joblib`. These files serve different roles in the current implementation.
 
 ---
 
@@ -444,10 +478,10 @@ The output location depends on the notebook's current working directory.
 
 - Model performance depends on the dataset and its quality.
 - The dataset may not represent all patient populations.
-- The evaluation results are based on one train-test split.
+- Evaluation results are based on one train-test split.
 - The application uses a previously saved model artifact.
 - Predictions are not guaranteed to be correct for individual patients.
-- The current notebook's categorical encoding implementation should be reviewed, especially for multi-category features, before treating the preprocessing pipeline as production-ready.
+- Further validation and preprocessing review are required before any real-world clinical application.
 
 ---
 
@@ -455,14 +489,15 @@ The output location depends on the notebook's current working directory.
 
 Possible future development directions include:
 
-- Improving categorical feature preprocessing using a unified Scikit-learn Pipeline.
-- Performing hyperparameter tuning.
+- Hyperparameter tuning.
 - Applying cross-validation.
-- Adding feature importance and explainable AI techniques.
-- Improving the model evaluation process.
+- Improving categorical feature preprocessing.
+- Adding feature importance analysis.
+- Integrating Explainable AI (XAI) techniques.
+- Improving model evaluation and validation.
 - Adding more clinical data.
-- Improving the user interface and dashboard.
-- Deploying the application online.
+- Enhancing the user interface.
+- Deploying additional model versions.
 
 ---
 
@@ -480,12 +515,24 @@ The predictions generated by this application should not be used to make medical
 
 **Abdulrahman Ahmed Shaban Elsayed**
 
-GitHub Repository:
+**GitHub Repository:**
 
 [Heart Failure Prediction Project](https://github.com/Abdulrahman-Ahmed1/Heart_failure_predction.git)
 
-**Project Category:** Machine Learning / Data Science
+**Live Application:**
+
+[HeartCare AI – Streamlit Demo](https://heartfailurepredction-nfsnbvh4gtape6hswm3kw9.streamlit.app/Heart_Disease_Prediction)
+
+**Project Category:** Data Science / Machine Learning
 
 **Main Model:** Support Vector Machine (SVM)
 
 **Application Framework:** Streamlit
+
+---
+
+<p align="center">
+
+**Built with Python, Machine Learning & Streamlit ❤️**
+
+</p>
